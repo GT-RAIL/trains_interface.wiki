@@ -1,0 +1,20 @@
+Welcome to the TrainsInterface wiki!
+
+List of things to implement:
+* Python HTN/demonstration implementation to replace heres-how using heres-how ROS API. Support saving and clean restart on queue active user changne.
+* Logging implementation (list of actions executed, list of objects in each lunchbox at end, HTN output to file)
+* Undo on failed pickup/store attempt in tablebot_heres_how_action_executor
+* Error logging (record detected errors in pickup/store and use of undo)
+* Instructions/tutorial specifying target lunch type (main, fruit, snack, beverage)
+* Script for object grasp benchmarking (try each grasp for each object a certain number of times and record success/failures).
+* Substitution questions when applying learned task with missing objects. Log substitutions suggested and user's answers.
+* Schedule and description with appropriate links on homepage.
+* Warning/extend time when actions are being executed but queue is expiring.
+* Notification via tab/title bar when you become the active user in the queue.
+
+Bugs:
+* mjpegcanvas labels in wrong place on first call.
+* Nice error page when not logged in.
+* Re-add success/attempts tracking to grasping pipeline and check grasp failure conditions for trying a given grasp. Currently, it might not allow using a grasp that has non-zero number of failures.
+* Buy new soup/main item to replace soup and tuna salad.
+
