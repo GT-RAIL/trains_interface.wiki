@@ -13,8 +13,8 @@ List of things to implement:
 * Notification via tab/title bar when you become the active user in the queue.
 
 Bugs:
-* mjpegcanvas labels in wrong place on first call.
-* Nice error page when not logged in. FIXED
+* mjpegcanvas labels in wrong place on first call. **FIXED**(but not 100% tested)
+* Nice error page when not logged in. **FIXED**
 * Re-add success/attempts tracking to grasping pipeline and check grasp failure conditions for trying a given grasp. Currently, it might not allow using a grasp that has non-zero number of failures.
 * Buy new soup/main item to replace soup and tuna salad.
 
