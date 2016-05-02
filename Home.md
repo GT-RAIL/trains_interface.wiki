@@ -14,7 +14,7 @@ List of things to implement:
 
 Bugs:
 * mjpegcanvas labels in wrong place on first call.
-* Nice error page when not logged in.
+* Nice error page when not logged in. FIXED
 * Re-add success/attempts tracking to grasping pipeline and check grasp failure conditions for trying a given grasp. Currently, it might not allow using a grasp that has non-zero number of failures.
 * Buy new soup/main item to replace soup and tuna salad.
 
