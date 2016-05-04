@@ -1,6 +1,7 @@
 Welcome to the TrainsInterface wiki!
 
 List of things to implement:
+* Send the user ID from the Webinterface
 * Python HTN/demonstration implementation to replace heres-how using heres-how ROS API. Support saving and clean restart on queue active user changne.
 * Logging implementation (list of actions executed, list of objects in each lunchbox at end, HTN output to file)
 * Undo on failed pickup/store attempt in tablebot_heres_how_action_executor
