@@ -1,7 +1,7 @@
 Welcome to the TrainsInterface wiki!
 
 List of things to implement:
-* Send the user ID from the Webinterface  **carl Working on**
+* Send the user ID from the Webinterface  **done**
 * Python HTN/demonstration implementation to replace heres-how using heres-how ROS API. Support saving and clean restart on queue active user change. **done**
 * Logging implementation (list of actions executed, list of objects in each lunchbox at end, HTN output to file) **done**
 * Undo on failed pickup/store attempt in tablebot_heres_how_action_executor **done**
@@ -10,7 +10,7 @@ List of things to implement:
 * Script for object grasp benchmarking (try each grasp for each object a certain number of times and record success/failures).
 * Substitution questions when applying learned task with missing objects. Log substitutions suggested and user's answers. **done**
 * Schedule and description with appropriate links on homepage.
-* Warning/extend time when actions are being executed but queue is expiring. **carl Working on**
+* Warning/extend time when actions are being executed but queue is expiring. **done with admin mode**
 * Notification via tab/title bar when you become the active user in the queue. **done**
 * ROS param for turning off suggestions. Instead provide message saying something like, "This action cannot be executed since not all input items are available" and then fail, requiring them to fall back to executing multiple pickup & store actions. **done**
 
